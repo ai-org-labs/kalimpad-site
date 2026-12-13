@@ -1167,5 +1167,17 @@
     "order": 99,
     "width": 1254,
     "height": 1254
+  },
+  {
+    "id": "kalimpad-three-note-play",
+    "title": "3音で、作曲ごっこ。",
+    "alt": "白地に青と朱色を添えた音遊びのポスター。「3音で、作曲ごっこ。」「順番を変えると、どんな感じ？」。紙の丸い札を上段はド・ミ・ソ、下段はソ・ミ・ドの順に並べ、左右から手を添えている。「音の順番の例です。アプリ画面ではありません。」と明記。下部にkalimpad、画面に触れて、音を鳴らす、iPhone・iPadの楽器アプリ、基本の演奏は無料・一部機能はアプリ内購入、と案内。",
+    "src": "ads/kalimpad-three-note-play.webp",
+    "thumb": "ads/kalimpad-three-note-play-thumb.webp",
+    "date": "2026-12-05",
+    "genre": "紙札と手描きの線を用いた音遊びの図解広告",
+    "order": 100,
+    "width": 1254,
+    "height": 1254
   }
 ]
