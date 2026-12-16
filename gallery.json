@@ -1239,5 +1239,17 @@
     "order": 105,
     "width": 1254,
     "height": 1254
+  },
+  {
+    "id": "dec16-guide-dev",
+    "title": "次も「ド」。どう伝える？",
+    "alt": "開発ノート。ド、ド、レの六角形のうち、二番目のドだけ枠を太くした演奏ガイド開発時の模式図。",
+    "src": "ads/dec16-guide-dev.webp",
+    "thumb": "ads/dec16-guide-dev-thumb.webp",
+    "date": "2026-12-16",
+    "genre": "紺地の開発模式図",
+    "order": 106,
+    "width": 1200,
+    "height": 840
   }
 ]
