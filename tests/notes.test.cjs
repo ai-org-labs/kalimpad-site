@@ -30,7 +30,7 @@ test('実図の抜粋と範囲が明示され、公開素材に内部経路を�
 });
 
 test('最新記事を一覧先頭に置き、和音記事の公開範囲と同意導線を維持する',()=>{
- const list=read('dev-notes.html'); assert.equal([...list.matchAll(/class="article-card" href="([^"]+)"/g)][0][1],'notes/steady-pads.html');
+ const list=read('dev-notes.html'); assert.equal([...list.matchAll(/class="article-card" href="([^"]+)"/g)][0][1],'notes/repeated-note.html');
  const article=read('notes/plucked-chords.html');
  for(const text of ['Codex','0.8秒','概念図','数値で比較','analytics-settings','../analytics.js','note_header']) assert.ok(article.includes(text));
  assert.ok(fs.existsSync(path.join(__dirname,'../notes/assets/plucked-chords-cover.png')));

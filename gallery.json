@@ -1227,5 +1227,17 @@
     "order": 104,
     "width": 1024,
     "height": 1536
+  },
+  {
+    "id": "kalimpad-sound-with-friend",
+    "title": "何の音に聞こえる？",
+    "alt": "白地に茶色の線、桃色とオリーブ色を使った人物ポスター。上部に「何の音に聞こえる？」「友だちと、音を聴きくらべる。」。テーブルで女性がスマートフォンを持ち、指を画面側へ伸ばす。向かいの男性が笑顔で聴いている。端末の背面が見え、実画面は掲載されていない。下部にkalimpad、画面に触れて弾くiPhone・iPadの楽器アプリ、11音色は無料、一部機能はアプリ内購入。「遊び方の提案です。演奏場面はイメージです。」と明記。",
+    "src": "ads/kalimpad-sound-with-friend.webp",
+    "thumb": "ads/kalimpad-sound-with-friend-thumb.webp",
+    "date": "2026-12-06",
+    "genre": "二人の会話を描く一枚のペン画ポスター",
+    "order": 105,
+    "width": 1254,
+    "height": 1254
   }
 ]

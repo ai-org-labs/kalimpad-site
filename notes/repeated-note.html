@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>次も「ド」。どう伝える？ | kalimpad 開発ノート</title><meta name="description" content="「ド、ド、レ」。最初のドを弾いても、次に光るのは同じ場所です。演奏ガイドに小さな合図を足した日の話です。">
+<link rel="canonical" href="https://ai-org-labs.github.io/kalimpad-site/notes/repeated-note.html"><meta property="og:type" content="article"><meta property="og:title" content="次も「ド」。どう伝える？"><meta property="og:description" content="「ド、ド、レ」。最初のドを弾いても、次に光るのは同じ場所です。演奏ガイドに小さな合図を足した日の話です。"><meta property="og:url" content="https://ai-org-labs.github.io/kalimpad-site/notes/repeated-note.html"><meta property="og:image" content="https://ai-org-labs.github.io/kalimpad-site/notes/assets/repeated-note-cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../notes.css"><link rel="stylesheet" href="../analytics.css"><script defer src="../analytics.js"></script></head><body>
+<a class="skip" href="#content">本文へ</a>
+<header class="notes-header"><div class="header-inner"><a class="brand" href="../index.html"><img src="../icon.png" width="36" height="36" alt="">kalimpad</a><a data-analytics-placement="note_header" class="header-cta" href="https://apps.apple.com/jp/app/kalimpad/id6818530043" aria-label="kalimpadをApp Storeで見る">App Storeで試す <span aria-hidden="true">↗</span></a></div></header>
+<main id="content"><nav class="crumb"><a href="../index.html">ホーム</a> / <a href="../dev-notes.html">開発ノート</a></nav><article><div class="article-heading"><p class="eyebrow">DEVELOPMENT NOTE / 08</p><h1 style="font-size:clamp(30px,6vw,64px)">次も「ド」。どう伝える？</h1><p class="lede">「ド、ド、レ」。最初のドを弾いても、次に光るのは同じ場所です。演奏ガイドに小さな合図を足した日の話です。</p><p class="meta">2026年12月16日 · ai-org-labs</p></div><div class="article-body">
+<h2>指の下で、次の音に進んでいる</h2>
+<p>kalimpadの演奏ガイドを作り始めたとき、作り手がAIに伝えた希望は、いつもの演奏画面にそのまま案内を出すことでした。そこでCodexは、次に弾く六角形を光る枠で囲みました。正しい音に新しく触れると、次の音に進みます。押さえたままでは進みません。</p>
+<p>たとえば「ド、レ」なら、枠が移ったことで最初のドが受け付けられたと分かります。ところが「ド、ド」では、ひとつ目を弾いた直後も枠の場所は同じ。指を離してもう一度弾く場面で、位置だけでは進んだことが伝わりません。</p>
+<img src="assets/repeated-note-cover.png" style="width:100%;height:auto" alt="ド、ド、レの順で、二番目のドだけ枠が太くなる開発時の模式図。">
+<h2>同じ場所で、一度だけ太く</h2>
+<p>10月4日の実装で、Codexは同じ音が次の対象になった瞬間に枠を太くし、0.6秒かけて元に戻す処理を加えました。パッドの色も音もそのままです。指を置き続けても、別の音を弾いても、この合図は繰り返しません。</p>
+<p>両手で弾くときには、もう一つ判断が要ります。右手がメロディーを弾いている間、左手は一拍休んで、また同じ低音を弾くことがあります。そこで左右を別々に見て、それぞれの手が休みの前に弾くはずだった音と比べるようにしました。</p>
+<h2>一時停止から戻ったときは？</h2>
+<p>再開しただけで枠が太くなると、いま一音弾いたように見えてしまいます。実装前に用意した三つのテストでは、合図の出方と収まり方、一時停止や再開、両手の休みを含むケースを確認しました。実装後にテストが通り、レビューで見つかったAndroid側の枠位置のずれも修正しました。</p>
+<aside class="source-note"><p>2026年10月4日の開発記録に基づきます。人が指定したのは演奏画面に案内を出すことです。合図の長さを誰が決めたかは記録から特定できません。当時のテストで確かめたのは合図が出る条件です。実際に指で隠れる画面でどれだけ見やすくなったかは未確認です。</p></aside></div><aside class="product"><div><p class="eyebrow">TRY WHAT WE’RE BUILDING</p><h2>つくっているのは、指先の楽器。</h2><p>kalimpadをiPhone・iPadで。</p></div><a data-analytics-placement="product_badge" class="store-badge" href="https://apps.apple.com/jp/app/kalimpad/id6818530043"><img src="../app-store-badge-ja.svg" width="163" height="60" alt="App Storeからダウンロード"></a></aside><p><a href="../dev-notes.html">← 開発ノート一覧へ</a></p></article></main>
+<footer><a href="../dev-notes.html">開発ノート</a><a href="../index.html">アプリ紹介</a><a href="../privacy-ja.html">プライバシー</a><span>© 2026 ai-org-labs</span></footer><div class="site-privacy-links"><a href="../site-privacy.html">Webサイトのプライバシー</a><button type="button" id="analytics-settings">アクセス解析の設定</button></div></body></html>
