@@ -1275,5 +1275,53 @@
     "order": 108,
     "width": 1254,
     "height": 1254
+  },
+  {
+    "id": "dec16-first-score",
+    "title": "自分でつくる、短いメロディー。",
+    "alt": "ド、ミ、ソ、ドと色の違う丸が上がって戻るメロディーの例。楽譜作成で弾いて入力。自作楽譜は1曲まで作成・保存・編集が無料。2曲目以降の保存はPro。",
+    "src": "ads/dec16-first-score.webp",
+    "thumb": "ads/dec16-first-score-thumb.webp",
+    "date": "2026-12-16",
+    "genre": "音の高さを色玉で示す図解",
+    "order": 109,
+    "width": 1200,
+    "height": 1320
+  },
+  {
+    "id": "kalimpad-guide-space",
+    "title": "曲を選ぶと、パッドが縮む？",
+    "alt": "開発時の模式図。左は操作欄の高さを先に確保したため演奏面が縮む。右は演奏面の広さを保ったまま、上下に移動できる操作欄を重ねた。",
+    "src": "ads/kalimpad-guide-space.webp",
+    "thumb": "ads/kalimpad-guide-space-thumb.webp",
+    "date": "2026-12-16",
+    "genre": "配色を絞った比較図",
+    "order": 110,
+    "width": 1200,
+    "height": 1050
+  },
+  {
+    "id": "dec16-duet",
+    "title": "両手で、ひとり二役。",
+    "alt": "iPad横画面。左手にカリンバ、右手にオルゴールを割り当てる例を橙と水色の円で示す。左右別の音色で弾ける無料機能。",
+    "src": "ads/dec16-duet.webp",
+    "thumb": "ads/dec16-duet-thumb.webp",
+    "date": "2026-12-16",
+    "genre": "レコード盤を模した二色の図解",
+    "order": 111,
+    "width": 1200,
+    "height": 940
+  },
+  {
+    "id": "dec16-comic-08",
+    "title": "おと、となり。第8話「おきゃくさん」",
+    "alt": "第8話「おきゃくさん」。タポが「つれてきた。」と小さな双葉の鉢を抱えてやって来る。ほつが端末で「ぽろん」と鳴らすと、タポは鉢をくるっと回す。「こっちが、まえ。」ピケも「ぽん」と鳴らす。演奏場面はイメージ。",
+    "src": "ads/dec16-comic-08.webp",
+    "thumb": "ads/dec16-comic-08-thumb.webp",
+    "date": "2026-12-16",
+    "genre": "白地の4コマ漫画",
+    "order": 112,
+    "width": 1024,
+    "height": 1536
   }
 ]
