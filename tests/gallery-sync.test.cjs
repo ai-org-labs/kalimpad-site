@@ -5,7 +5,7 @@ test('公開画像の最新登録と静的フォールバックが一致する',
  assert.equal(new Set(items.map(x=>x.id)).size,items.length);
  assert.ok(items.some(x=>x.id==='kalimpad-three-notes'));
  assert.ok(items.some(x=>x.id==='kalimpad-pad-size'));
- assert.equal(top(items)[0].id,'dec16-comic-08');
+ assert.equal(top(items)[0].id,'dec16-ear-start' );
  const home=fs.readFileSync('index.html','utf8'),grid=fs.readFileSync('gallery.html','utf8');
  assert.deepEqual([...home.matchAll(/class="ad-slide"[^>]*><img src="([^"]+)"/g)].map(m=>m[1]),top(items).map(x=>x.src));
  assert.deepEqual([...grid.matchAll(/<a href="([^"]+)" data-art/g)].map(m=>m[1]),latest(items).map(x=>x.src));
@@ -15,7 +15,7 @@ test('公開画像の最新登録と静的フォールバックが一致する',
 
 test('公開済みスコア作成画像を一覧へ含む',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-score-seed'));});
 
-test('最新5件を制作日と登録順で選ぶ',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.deepEqual(top(items).map(x=>x.id),['dec16-comic-08','dec16-duet','kalimpad-guide-space','dec16-first-score','dec16-guide-dev']);for(const id of ['kalimpad-comic-07','kalimpad-last-note-theatre'])assert.ok(items.some(x=>x.id===id));});
+test('最新5件を制作日と登録順で選ぶ',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.deepEqual(top(items).map(x=>x.id),['dec16-ear-start','dec16-comic-08','dec16-duet','kalimpad-guide-space','dec16-first-score' ]);for(const id of ['kalimpad-comic-07','kalimpad-last-note-theatre'])assert.ok(items.some(x=>x.id===id));});
 
 test('synth-city published asset is included',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-synth-city'));});
 
@@ -24,4 +24,4 @@ test('sound-choice-pro published asset is included',()=>{const items=JSON.parse(
 test('公開済みサイドバー画像を一覧へ含む',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-sidebar-expression'));});
 
 test('comic04 published asset is included',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-comic-04'));});
-test('操作欄の記事が先頭で前記事の図も残る',()=>{assert.equal(fs.readFileSync('dev-notes.html','utf8').match(/article-card. href=.notes\/([^"]+)/)[1],'guide-space.html');assert.ok(fs.existsSync('notes/assets/guide-space-cover.png'));assert.ok(fs.existsSync('notes/assets/repeated-note-cover.png'));});
+test('MIDIの記事が先頭で前記事の図も残る',()=>{assert.equal(fs.readFileSync('dev-notes.html','utf8').match(/article-card. href=.notes\/([^"]+)/)[1],'midi-check.html');assert.ok(fs.existsSync('notes/assets/guide-space-cover.png'));assert.ok(fs.existsSync('notes/assets/repeated-note-cover.png'));});

@@ -1323,5 +1323,17 @@
     "order": 112,
     "width": 1024,
     "height": 1536
+  },
+  {
+    "id": "dec16-ear-start",
+    "title": "好きな曲の出だし、最初の音はどれ？",
+    "alt": "好きな曲の出だし、最初の音はどれ？ Web試奏の画面に水色のDとE、紫のC4などが並ぶ。六角形に触れるとカリンバの音が鳴り、投稿のリンクからブラウザで試せる。",
+    "src": "ads/dec16-ear-start.webp",
+    "thumb": "ads/dec16-ear-start-thumb.webp",
+    "date": "2026-12-16",
+    "genre": "クリーム色のクイズと実画面",
+    "order": 113,
+    "width": 1200,
+    "height": 1260
   }
 ]
