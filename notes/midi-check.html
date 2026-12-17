@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MIDIを送れた。音は鳴った？ | kalimpad 開発ノート</title><meta name="description" content="外部アプリで音が出ない。そこでCodexが用意したのは、音を出さずに演奏の信号だけを受け取るテストでした。">
+<link rel="canonical" href="https://ai-org-labs.github.io/kalimpad-site/notes/midi-check.html"><meta property="og:type" content="article"><meta property="og:title" content="MIDIを送れた。音は鳴った？"><meta property="og:description" content="外部アプリで音が出ない。そこでCodexが用意したのは、音を出さずに演奏の信号だけを受け取るテストでした。"><meta property="og:url" content="https://ai-org-labs.github.io/kalimpad-site/notes/midi-check.html"><meta property="og:image" content="https://ai-org-labs.github.io/kalimpad-site/notes/assets/midi-check-cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../notes.css"><link rel="stylesheet" href="../analytics.css"><script defer src="../analytics.js"></script></head><body>
+<a class="skip" href="#content">本文へ</a>
+<header class="notes-header"><div class="header-inner"><a class="brand" href="../index.html"><img src="../icon.png" width="36" height="36" alt="">kalimpad</a><a data-analytics-placement="note_header" class="header-cta" href="https://apps.apple.com/jp/app/kalimpad/id6818530043" aria-label="kalimpadをApp Storeで見る">App Storeで試す <span aria-hidden="true">↗</span></a></div></header>
+<main id="content"><nav class="crumb"><a href="../index.html">ホーム</a> / <a href="../dev-notes.html">開発ノート</a></nav><article><div class="article-heading"><p class="eyebrow">DEVELOPMENT NOTE / 10</p><h1 style="font-size:clamp(30px,6vw,64px)">MIDIを送れた。音は鳴った？</h1><p class="lede">外部アプリで音が出ない。そこでCodexが用意したのは、音を出さずに演奏の信号だけを受け取るテストでした。</p><p class="meta">2026年12月17日 · ai-org-labs</p></div><div class="article-body"><h2>指が触れたことを、別の楽器に伝える</h2>
+<p>kalimpadの六角形を弾くと、カリンバの音が鳴ります。では、同じ指の動きでMacの楽器を弾くにはどうするか。そこで使うのがMIDI出力（Pro）です。送るのは「どの音を、いつ鳴らすか」という演奏の情報です。受け取った側の楽器が音を出します。</p>
+<p>開発中、外部の音楽アプリで音が出ないという報告がありました。どんな接続で試したか、相手のアプリが演奏の情報を受け取っていたかは、その時点では分かりませんでした。</p>
+<h2>音を出さない受け手を作る</h2>
+<p>10月12日、報告を受けたAIのCodexは、Macの中にテスト用の受け取り先を用意しました。一つの音を鳴らす合図（Note On）と止める合図（Note Off）を送り、両方が届くかを調べました。受け手が信号を拾う方法と、送り手が宛先を指定する方法。どちらでも二つの合図が届きました。</p>
+<p>このテストの受け手は、合図を記録するだけです。ここで一音も聞こえなくても、テストは成功します。そこで、送る側で確認できたことと、実際に楽器を弾いて確かめることを分けて記録しました。</p>
+<img src="assets/midi-check-cover.png" style="width:100%;height:auto" alt="Mac内での信号の受信と、iPhoneをUSBでMacにつないだ演奏の確認を分けた模式図">
+<h2>iPhoneで弾き、Macで聴く</h2>
+<p>翌日、実機で試した利用者から、iPhoneをUSBでMacにつなぎ、GarageBandで音を鳴らせたという報告がありました。ここで初めて、この組み合わせで指先の演奏が音になるところまで確認できました。</p>
+<aside class="source-note"><p>2026年10月12〜14日の開発記録より。最初の報告と同じ接続条件だったかは不明です。無音の原因や、ほかのアプリでの動作、接続し直した場合の結果はこの確認からは分かりません。</p></aside></div><aside class="product"><div><p class="eyebrow">TRY WHAT WE’RE BUILDING</p><h2>つくっているのは、指先の楽器。</h2><p>kalimpadをiPhone・iPadで。</p></div><a data-analytics-placement="product_badge" class="store-badge" href="https://apps.apple.com/jp/app/kalimpad/id6818530043"><img src="../app-store-badge-ja.svg" width="163" height="60" alt="App Storeからダウンロード"></a></aside><p><a href="../dev-notes.html">← 開発ノート一覧へ</a></p></article></main>
+<footer><a href="../dev-notes.html">開発ノート</a><a href="../index.html">アプリ紹介</a><a href="../privacy-ja.html">プライバシー</a><span>© 2026 ai-org-labs</span></footer><div class="site-privacy-links"><a href="../site-privacy.html">Webサイトのプライバシー</a><button type="button" id="analytics-settings">アクセス解析の設定</button></div></body></html>
