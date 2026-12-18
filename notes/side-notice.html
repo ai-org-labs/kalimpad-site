@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左だけ変えたのに、右にも出た。 | kalimpad 開発ノート</title><meta name="description" content="iPadで左の余韻を変えると、右にもお知らせが出る。表示を分けるとき、文字を消すタイマーも二つにしました。">
+<link rel="canonical" href="https://ai-org-labs.github.io/kalimpad-site/notes/side-notice.html"><meta property="og:type" content="article"><meta property="og:title" content="左だけ変えたのに、右にも出た。"><meta property="og:description" content="iPadで左の余韻を変えると、右にもお知らせが出る。表示を分けるとき、文字を消すタイマーも二つにしました。"><meta property="og:url" content="https://ai-org-labs.github.io/kalimpad-site/notes/side-notice.html"><meta property="og:image" content="https://ai-org-labs.github.io/kalimpad-site/notes/assets/side-notice-cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../notes.css"><link rel="stylesheet" href="../analytics.css"><script defer src="../analytics.js"></script></head><body>
+<a class="skip" href="#content">本文へ</a>
+<header class="notes-header"><div class="header-inner"><a class="brand" href="../index.html"><img src="../icon.png" width="36" height="36" alt="">kalimpad</a><a data-analytics-placement="note_header" class="header-cta" href="https://apps.apple.com/jp/app/kalimpad/id6818530043" aria-label="kalimpadをApp Storeで見る">App Storeで試す <span aria-hidden="true">↗</span></a></div></header>
+<main id="content"><nav class="crumb"><a href="../index.html">ホーム</a> / <a href="../dev-notes.html">開発ノート</a></nav><article><div class="article-heading"><p class="eyebrow">DEVELOPMENT NOTE / 11</p><h1 style="font-size:clamp(30px,6vw,64px)">左だけ変えたのに、右にも出た。</h1><p class="lede">iPadで左の余韻を変えると、右にもお知らせが出る。表示を分けるとき、文字を消すタイマーも二つにしました。</p><p class="meta">2026年12月18日 · ai-org-labs</p></div><div class="article-body">
+<h2>左手の音を変えたとき</h2>
+<p>iPadを横にすると、kalimpadは左右に演奏面を並べられます。たとえば、左手はカリンバ、右手はオルゴール。左の音だけ短く切れるように余韻を変えたとします。ところが、変更を知らせる文字が右にも出たら、右手の音まで変えたかと気になります。</p>
+<p>2026年10月14日の開発記録に残っているのは、利用者が見つけたこの表示の問題です。両側の音が変わったという報告はありません。そこで調べたのは、演奏面のどこにお知らせが出て、いつ消えるかでした。</p>
+<img src="assets/side-notice-cover.png" style="width:100%;height:auto" alt="左の余韻を変更した際、修正前は左右に出た表示が、修正後は左だけに出る模式図">
+<h2>左の表示が消える前に、右も変えたら？</h2>
+<p>AIのCodexは、左右の演奏面で短いお知らせを共有していた部分を、演奏面ごとに分けました。表示する場所と一緒に分けたのが、文字を消すまでの時間を計るタイマーです。</p>
+<p>たとえば、左の表示が消えかけたところで右を操作します。タイマーが一つだと、右に合わせて数え直すことで、先に出した左の文字まで長く残るかもしれません。それぞれが自分の操作から時間を計れば、左が先に消え、右はもう少し残ります。同じ表示の仕組みを使っていたキーや音域の変更にも、この分け方を適用しました。</p>
+<h2>左右を続けて弾く場面をテストに残す</h2>
+<p>左だけを操作したとき、右だけを操作したとき、左右を続けて操作したとき。Codexが用意した三つの自動テストは、修正前には失敗し、修正後には通りました。左右それぞれの表示先と、時間が来たら表示が消えることを確かめました。</p>
+<aside class="source-note"><p>10月14日の修正記録より。実機で演奏しながらの読みやすさや、修正後に報告者が再確認したかどうかは、この記録では分かりません。</p></aside></div><aside class="product"><div><p class="eyebrow">TRY WHAT WE’RE BUILDING</p><h2>つくっているのは、指先の楽器。</h2><p>kalimpadをiPhone・iPadで。</p></div><a data-analytics-placement="product_badge" class="store-badge" href="https://apps.apple.com/jp/app/kalimpad/id6818530043"><img src="../app-store-badge-ja.svg" width="163" height="60" alt="App Storeからダウンロード"></a></aside><p><a href="../dev-notes.html">← 開発ノート一覧へ</a></p></article></main>
+<footer><a href="../dev-notes.html">開発ノート</a><a href="../index.html">アプリ紹介</a><a href="../privacy-ja.html">プライバシー</a><span>© 2026 ai-org-labs</span></footer><div class="site-privacy-links"><a href="../site-privacy.html">Webサイトのプライバシー</a><button type="button" id="analytics-settings">アクセス解析の設定</button></div></body></html>
