@@ -1335,5 +1335,77 @@
     "order": 113,
     "width": 1200,
     "height": 1260
+  },
+  {
+    "id": "dec17-key-cat",
+    "title": "「NEKO」を弾こう。",
+    "alt": "黄色い背景で黒猫が4つのキーから顔を出している。「NEKO」を弾こう。外付けキーボードのN、E、K、Oに順にド、ミ、ソ、レのパッドを割り当てる例。iPhone・iPadの楽器アプリkalimpadの無料機能。対応機器が必要。",
+    "src": "ads/dec17-key-cat.webp",
+    "thumb": "ads/dec17-key-cat-thumb.webp",
+    "date": "2026-12-17",
+    "genre": "黒猫のタイポグラフィポスター",
+    "order": 114,
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "id": "20261217-midi-check",
+    "title": "MIDIを送れた。音は鳴った？",
+    "alt": "テストで信号が届いた様子と、iPhoneをUSBでMacにつなぎ音が鳴った実機確認を並べた模式図。MIDI出力はPro。",
+    "src": "ads/20261217-midi-check.webp",
+    "thumb": "ads/20261217-midi-check-thumb.webp",
+    "date": "2026-12-17",
+    "genre": "開発ノート模式図",
+    "order": 115,
+    "width": 1200,
+    "height": 1080
+  },
+  {
+    "id": "20261217-photo-stage",
+    "title": "愛猫の写真を、演奏の背景に。",
+    "alt": "白い写真枠の中で丸くなって眠る茶トラと音符。愛猫の写真を演奏の背景に。写真背景はkalimpad Pro。イラストはイメージです。",
+    "src": "ads/20261217-photo-stage.webp",
+    "thumb": "ads/20261217-photo-stage-thumb.webp",
+    "date": "2026-12-17",
+    "genre": "絵本風ポラロイド",
+    "order": 116,
+    "width": 1200,
+    "height": 1360
+  },
+  {
+    "id": "20261217-comic-09",
+    "title": "おと、となり。第9話「かみの音」",
+    "alt": "ほつが端末で「ぽん ぽん」。ピケの水玉の包み紙が「かさっ」。ピケは紙を抱えて「ごめん。」ほつがまた弾き「そこ、ピケのとこ。」最後は二人で笑って「ぽん ぽん」「かさっ」。演奏画面はイメージです。",
+    "src": "ads/20261217-comic-09.webp",
+    "thumb": "ads/20261217-comic-09-thumb.webp",
+    "date": "2026-12-17",
+    "genre": "日常4コマ",
+    "order": 117,
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "20261217-night-chord",
+    "title": "ドに、どっちを重ねる？",
+    "alt": "紺色の背景に上段はドとミ、下段はドとソ。ドにどちらを重ねるか選ぶ和音の例。無料で弾けます。",
+    "src": "ads/20261217-night-chord.webp",
+    "thumb": "ads/20261217-night-chord-thumb.webp",
+    "date": "2026-12-17",
+    "genre": "夜色の二択図",
+    "order": 118,
+    "width": 1200,
+    "height": 1160
+  },
+  {
+    "id": "20261218-comic-10",
+    "title": "おと、となり。第10話「はんぶんこ」",
+    "alt": "ほつが「はい、ひとりでどうぞ。」と端末を譲る。ピケがぽんと一音。「はんぶんこ、しない？」と端末を真ん中に戻す。両側から二人で弾いて、頭がこつん。演奏画面はイメージ。",
+    "src": "ads/20261218-comic-10.webp",
+    "thumb": "ads/20261218-comic-10-thumb.webp",
+    "date": "2026-12-18",
+    "genre": "白地の4コマ漫画",
+    "order": 119,
+    "width": 1024,
+    "height": 1536
   }
 ]
