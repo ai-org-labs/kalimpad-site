@@ -1431,5 +1431,17 @@
     "order": 121,
     "width": 1200,
     "height": 1120
+  },
+  {
+    "id": "20261218-tone-menu",
+    "title": "宝箱を開けた音、自分で弾こう！",
+    "alt": "開いたドット絵の宝箱。効果音の例はド、ソ、高いド。C、G、高いC。8ビット音色は無料。",
+    "src": "ads/20261218-tone-menu.webp",
+    "thumb": "ads/20261218-tone-menu-thumb.webp",
+    "date": "2026-12-18",
+    "genre": "宝箱のドット絵と音名階段",
+    "order": 122,
+    "width": 1200,
+    "height": 1200
   }
 ]
