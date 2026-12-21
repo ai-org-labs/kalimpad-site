@@ -1467,5 +1467,17 @@
     "order": 124,
     "width": 1200,
     "height": 1440
+  },
+  {
+    "id": "20261220-bird-call",
+    "title": "鳥の声、弾けるかな？",
+    "alt": "枝にとまった緑の小鳥。鳴き声をまねる一例はソ・ミ・ソ（G・E・G）。カリンバ音色は無料。",
+    "src": "ads/20261220-bird-call.webp",
+    "thumb": "ads/20261220-bird-call-thumb.webp",
+    "date": "2026-12-20",
+    "genre": "絵本の一枚絵",
+    "order": 125,
+    "width": 1200,
+    "height": 1300
   }
 ]
