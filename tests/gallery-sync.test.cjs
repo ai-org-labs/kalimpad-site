@@ -24,4 +24,4 @@ test('sound-choice-pro published asset is included',()=>{const items=JSON.parse(
 test('公開済みサイドバー画像を一覧へ含む',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-sidebar-expression'));});
 
 test('comic04 published asset is included',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-comic-04'));});
-test('端末回転の記事が先頭で前記事の図も残る',()=>{assert.equal(fs.readFileSync('dev-notes.html','utf8').match(/article-card. href=.notes\/([^"]+)/)[1],'dual-voice.html');assert.ok(fs.existsSync('notes/assets/guide-space-cover.png'));assert.ok(fs.existsSync('notes/assets/repeated-note-cover.png'));});
+test('写真背景の記事が先頭で前記事の図も残る',()=>{assert.equal(fs.readFileSync('dev-notes.html','utf8').match(/article-card. href=.notes\/([^"]+)/)[1],'one-photo.html');assert.ok(fs.existsSync('notes/assets/guide-space-cover.png'));assert.ok(fs.existsSync('notes/assets/repeated-note-cover.png'));});

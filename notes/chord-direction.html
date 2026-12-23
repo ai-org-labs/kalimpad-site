@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>和音の光、どっち向き？ | kalimpad 開発ノート</title><meta name="description" content="和音を弾く前に、別の音に触れてみる。次に弾く和音は同じなのに、案内の向きが変わってしまいました。">
+<link rel="canonical" href="https://ai-org-labs.github.io/kalimpad-site/notes/chord-direction.html"><meta property="og:type" content="article"><meta property="og:title" content="和音の光、どっち向き？"><meta property="og:description" content="和音を弾く前に、別の音に触れてみる。次に弾く和音は同じなのに、案内の向きが変わってしまいました。"><meta property="og:url" content="https://ai-org-labs.github.io/kalimpad-site/notes/chord-direction.html"><meta property="og:image" content="https://ai-org-labs.github.io/kalimpad-site/notes/assets/chord-direction-cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../notes.css"><link rel="stylesheet" href="../analytics.css"><script defer src="../analytics.js"></script></head><body>
+<a class="skip" href="#content">本文へ</a>
+<header class="notes-header"><div class="header-inner"><a class="brand" href="../index.html"><img src="../icon.png" width="36" height="36" alt="">kalimpad</a><a data-analytics-placement="note_header" class="header-cta" href="https://apps.apple.com/jp/app/kalimpad/id6818530043" aria-label="kalimpadをApp Storeで見る">App Storeで試す <span aria-hidden="true">↗</span></a></div></header>
+<main id="content"><nav class="crumb"><a href="../index.html">ホーム</a> / <a href="../dev-notes.html">開発ノート</a></nav><article><div class="article-heading"><p class="eyebrow">DEVELOPMENT NOTE / 13</p><h1 style="font-size:clamp(30px,6vw,64px)">和音の光、どっち向き？</h1><p class="lede">和音を弾く前に、別の音に触れてみる。次に弾く和音は同じなのに、案内の向きが変わってしまいました。</p><p class="meta">2026年12月24日 · ai-org-labs</p></div><div class="article-body"><img style="width:100%" src="assets/chord-direction-cover.png" alt="和音ガイドの向きを示す模式図。修正前は直前の音へ、修正後は同じ和音の中で画面上最も近いパッドへ。"><h2>３つの音が、さっきのドを向く</h2>
+<p>10月15日、演奏ガイドの様子を写した画像が手がかりになりました。次に弾くのはレ・シ・高いレ。画面では、その３つのパッドの光が、どれも最後に触れた高いドのほうに向いていました。</p>
+<p>１音ずつなら、ひとつ前の音から次の音へ指を運びます。でも今度は３音を一緒に弾くところです。先に触れた１音に引っ張られると、同じ和音を練習しているのに、毎回同じ目印を頼りにできません。</p>
+<h2>シと高いレの間に注目する</h2>
+<p>人が示した画像の状態をCodexがテストで再現しました。修正前にはそのテストが失敗しています。そこで、和音のときは同じ和音を構成するパッドの中から、画面上でいちばん近い相手を選び、そちら側のすき間を光らせるようにしました。</p>
+<p>画像の例では、シと高いレが、ふたつの間にある同じすき間を案内します。和音の途中で別の指が触れても、目印は動きません。単音の案内は従来どおりです。</p>
+<h2>譜面の順番を入れ替えてみる</h2>
+<p>同じ３音を別の順で譜面に書いたらどうなるか。パッドのサイズを変えたらどうなるか。Codexはどちらも試験に加えました。演奏の正解を決める処理や音の鳴り方には手を入れず、光を描く処理だけを変更しています。</p>
+<aside class="source-note">2026年10月15日の開発記録より。自動テストは通過しました。当日の記録では実機での見え方は未確認で、弾きやすさの変化も測っていません。</aside></div><aside class="product"><div><p class="eyebrow">TRY WHAT WE’RE BUILDING</p><h2>つくっているのは、指先の楽器。</h2><p>kalimpadをiPhone・iPadで。</p></div><a data-analytics-placement="product_badge" class="store-badge" href="https://apps.apple.com/jp/app/kalimpad/id6818530043"><img src="../app-store-badge-ja.svg" width="163" height="60" alt="App Storeからダウンロード"></a></aside><p><a href="../dev-notes.html">← 開発ノート一覧へ</a></p></article></main>
+<footer><a href="../dev-notes.html">開発ノート</a><a href="../index.html">アプリ紹介</a><a href="../privacy-ja.html">プライバシー</a><span>© 2026 ai-org-labs</span></footer><div class="site-privacy-links"><a href="../site-privacy.html">Webサイトのプライバシー</a><button type="button" id="analytics-settings">アクセス解析の設定</button></div></body></html>
