@@ -15,7 +15,7 @@ test('公開画像の最新登録と静的フォールバックが一致する',
 
 test('公開済みスコア作成画像を一覧へ含む',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-score-seed'));});
 
-test('最新5件を制作日と登録順で選ぶ',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.deepEqual(top(items).map(x=>x.id),['20261224-web-share','20261222-comic-13','20261222-chord-direction','20261222-chime','20261221-intro-pause']);for(const id of ['kalimpad-comic-07','kalimpad-last-note-theatre'])assert.ok(items.some(x=>x.id===id));});
+test('最新5件を制作日と登録順で選ぶ',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.deepEqual(top(items).map(x=>x.id),['20261224-web-share','20261222-snow-harp','20261222-comic-13','20261222-chord-direction','20261222-chime']);for(const id of ['kalimpad-comic-07','kalimpad-last-note-theatre'])assert.ok(items.some(x=>x.id===id));});
 
 test('synth-city published asset is included',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-synth-city'));});
 

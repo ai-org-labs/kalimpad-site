@@ -1587,5 +1587,17 @@
     "order": 134,
     "width": 1080,
     "height": 1000
+  },
+  {
+    "id": "20261222-snow-harp",
+    "title": "雪が降る音を弾いたら？",
+    "alt": "夜空を斜めに降りる雪の結晶にソ・ミ・レ・ド。英字ではG・E・D・C。ハープ音色は無料。",
+    "src": "ads/20261222-snow-harp.webp",
+    "thumb": "ads/20261222-snow-harp-thumb.webp",
+    "date": "2026-12-22",
+    "genre": "雪の結晶の音名図",
+    "order": 135,
+    "width": 1200,
+    "height": 1480
   }
 ]
