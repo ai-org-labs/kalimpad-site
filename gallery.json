@@ -1551,5 +1551,17 @@
     "order": 131,
     "width": 1200,
     "height": 1280
+  },
+  {
+    "id": "20261222-chord-direction",
+    "title": "和音の光、どっち向き？",
+    "alt": "和音ガイドの向きを示す模式図。修正前は直前の音へ、修正後は同じ和音の中で画面上最も近いパッドへ。",
+    "src": "ads/20261222-chord-direction.webp",
+    "thumb": "ads/20261222-chord-direction-thumb.webp",
+    "date": "2026-12-22",
+    "genre": "紫と緑の比較図",
+    "order": 132,
+    "width": 1200,
+    "height": 1100
   }
 ]
