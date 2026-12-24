@@ -1599,5 +1599,17 @@
     "order": 135,
     "width": 1200,
     "height": 1480
+  },
+  {
+    "id": "20261224-gift-ear",
+    "title": "何の音か、当てて！",
+    "alt": "赤いリボンを結んだ緑の箱に大きな疑問符。画面を隠してカリンバかオルゴールかを当てる遊びの提案。iPhone・iPadで11音色無料。",
+    "src": "ads/20261224-gift-ear.webp",
+    "thumb": "ads/20261224-gift-ear-thumb.webp",
+    "date": "2026-12-24",
+    "genre": "ギフト包装の縦長ポスター",
+    "order": 136,
+    "width": 1200,
+    "height": 1350
   }
 ]
