@@ -5,7 +5,7 @@ test('公開画像の最新登録と静的フォールバックが一致する',
  assert.equal(new Set(items.map(x=>x.id)).size,items.length);
  assert.ok(items.some(x=>x.id==='kalimpad-three-notes'));
  assert.ok(items.some(x=>x.id==='kalimpad-pad-size'));
- assert.equal(top(items)[0].id,'20261224-gift-ear' );
+ assert.equal(top(items)[0].id,'20261224-guide-lantern' );
  const home=fs.readFileSync('index.html','utf8'),grid=fs.readFileSync('gallery.html','utf8');
  assert.deepEqual([...home.matchAll(/class="ad-slide"[^>]*><img src="([^"]+)"/g)].map(m=>m[1]),top(items).map(x=>x.src));
  assert.deepEqual([...grid.matchAll(/<a href="([^"]+)" data-art/g)].map(m=>m[1]),latest(items).map(x=>x.src));
@@ -15,7 +15,7 @@ test('公開画像の最新登録と静的フォールバックが一致する',
 
 test('公開済みスコア作成画像を一覧へ含む',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-score-seed'));});
 
-test('最新5件を制作日と登録順で選ぶ',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.deepEqual(top(items).map(x=>x.id),['20261224-gift-ear','20261224-web-share','20261222-snow-harp','20261222-comic-13','20261222-chord-direction']);for(const id of ['kalimpad-comic-07','kalimpad-last-note-theatre'])assert.ok(items.some(x=>x.id===id));});
+test('最新5件を制作日と登録順で選ぶ',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.deepEqual(top(items).map(x=>x.id),['20261224-guide-lantern','20261224-echo-hands','20261224-gift-ear','20261224-web-share','20261222-comic-14']);for(const id of ['kalimpad-comic-07','kalimpad-last-note-theatre'])assert.ok(items.some(x=>x.id===id));});
 
 test('synth-city published asset is included',()=>{const items=JSON.parse(fs.readFileSync('gallery.json','utf8'));assert.ok(items.some(x=>x.id==='kalimpad-synth-city'));});
 
